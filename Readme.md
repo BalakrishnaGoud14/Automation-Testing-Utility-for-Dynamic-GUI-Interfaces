@@ -79,6 +79,9 @@ automation-testing-utility/
 
 cd automation-testing-utility
 
+git clone https://github.com/BalakrishnaGoud14/Automation-Testing-Utility-for-Dynamic-GUI-Interfaces.git
+
+
 ### 2️⃣ Create a Virtual Environment
 
 python -m venv venv
