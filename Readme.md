@@ -1,4 +1,4 @@
-# 🚀 Automation Testing Utility for Dynamic Web Interfaces
+# 🚀 Automation Testing Utility for Dynamic GUI Interfaces
 
 A modular automation testing platform built using **Playwright (Python)** and **Django** to validate dynamic web application workflows such as authentication, form validation, and navigation flows.
 
