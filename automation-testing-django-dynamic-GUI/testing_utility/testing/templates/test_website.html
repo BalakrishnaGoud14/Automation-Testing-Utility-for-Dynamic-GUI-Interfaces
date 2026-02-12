@@ -1,0 +1,56 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Test Page</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+    <!-- Custom CSS -->
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <h1>
+                Automation Testing for Dynamic/Adaptive GUI Interfaces using Playwright
+            </h1>
+        </div>
+        <div>
+            <nav>
+                <input type="checkbox" id="menu-toggle" />
+                <label for="menu-toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <ul class="menu">
+                    <li><a href="{% url 'home' %}">Home</a></li>
+                    <li style="background-color: #ffe53b;background-image: linear-gradient(147deg, #ffe53b 0%, #ff2525 74%); color:white; border-radius:5px;padding:0.5rem 1rem;"><a href="#">Login Test</a></li>
+                    <li><a href="{% url 'navigation_test' %}">Page Navigation Test</a></li>
+                    <li><a href="{% url 'form_test' %}">End To End</a></li>
+                    <li><a href="{% url 'logout' %}">Log Out</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="container">
+            <form id="linkForm" method="post" action="{% url 'run_tests' %}"> 
+                <h2 style="color:red;">Login Test</h2>
+                {% csrf_token %}
+                <div id="link-inputs" class="scrollable-container">
+                    <div class="input-group1">
+                        <span class="input-number">1.</span>
+                        <input type="url" name="url[]" placeholder="Enter link" required />
+                        <input type="text" name="username[]" placeholder="Enter username" required />
+                        <input type="password" name="password[]" placeholder="Enter password" required />
+                        <button type="button" id="add-more" class="add-btn">+</button>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">Submit Links</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>

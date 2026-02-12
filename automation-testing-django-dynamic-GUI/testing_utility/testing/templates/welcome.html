@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome Page</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+    <!-- Custom CSS -->
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <h1> Automation Testing for Dynamic/Adaptive GUI Interfaces using playwright
+        </h1>
+      </div>
+      <div>
+        <nav>
+          <input type="checkbox" id="menu-toggle">
+          <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+            <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="{% url 'test_website' %}">Login Test</a></li>
+           
+            <li><a href="{% url 'navigation_test' %}">Page Navigation Test</a></li>
+            <li><a href="{% url 'form_test' %}">End To End</a></li>
+            <li><a href="{% url 'logout' %}">Log Out</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="container">
+        <div class="box">   </div>
+          <div class="bg-text">
+            <p>This Django application automates web testing tasks, including user authentication, form validation, and website navigation across Chromium, Firefox, and WebKit browsers. It dynamically handles various websites, validates input fields, tests login functionality, and tracks navigation performance. The system runs tests in parallel for efficiency, generates detailed reports, and provides a streamlined interface for initiating tests and viewing results.</p>
+          </div>
+  
+     
+      </div>
+    </div>
+
+    <script src="{% static 'js/script.js' %}"></script>
+    <!-- Your custom JS -->
+  </body>
+</html>
